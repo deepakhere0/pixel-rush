@@ -1,0 +1,93 @@
+:where(.pg-contact) .fq {
+  display: grid;
+  grid-template-columns: 420px minmax(0, 1fr);
+  gap: 70px;
+  align-items: start;
+}
+:where(.pg-contact) .fq button.qq {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 76px;
+  padding: 16px 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  text-align: left;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+:where(.pg-contact) .fq button.qq:hover {
+  color: #35d6ff;
+}
+:where(.pg-contact) .fq .it {
+  border-bottom: 2px solid #3a2168;
+}
+:where(.pg-contact) .fq .pm {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #32165c;
+  transition: all 0.25s;
+}
+:where(.pg-contact) .fq .op .pm {
+  background: #ff35c4;
+  transform: rotate(45deg);
+}
+:where(.pg-contact) .fq .an {
+  font-size: 20px;
+  line-height: 1.5;
+  color: #d6c9f0;
+  max-width: 680px;
+  padding: 0 0 26px;
+  animation: pr-up 0.25s ease-out;
+}
+:where(.pg-contact) .ct {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #35d6ff;
+  color: #0e0518;
+}
+:where(.pg-contact) .ct .fm {
+  padding: 80px 60px;
+  background: #0e0518;
+  color: #fff;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-contact) .fq {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  :where(.pg-contact) .fq .sd {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+  }
+  :where(.pg-contact) .fq .sd > div {
+    width: 220px;
+    flex: none;
+  }
+  :where(.pg-contact) .ct {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-contact) .fq .sd {
+    display: block;
+  }
+  :where(.pg-contact) .ct .fm {
+    padding: 50px 20px;
+  }
+  :where(.pg-contact) .fq button.qq {
+    font-size: 20px;
+  }
+}
+:where(.pg-contact) dd a {
+  color: inherit;
+}

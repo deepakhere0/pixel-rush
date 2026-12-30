@@ -1,0 +1,105 @@
+:where(.pg-judge) .jd {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr) 400px;
+  min-height: 940px;
+}
+:where(.pg-judge) .jd .li {
+  background: #0e0518;
+  padding: 24px 16px;
+}
+:where(.pg-judge) .jr {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  min-height: 84px;
+  padding: 10px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: #fff;
+  text-align: left;
+  transition: background 0.2s;
+}
+:where(.pg-judge) .jr:hover {
+  background: #241040;
+}
+:where(.pg-judge) .jr.on {
+  background: #32165c;
+}
+:where(.pg-judge) .jr img {
+  width: 76px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+:where(.pg-judge) .sc3 {
+  display: flex;
+  gap: 6px;
+}
+:where(.pg-judge) .sc3 button {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  border: 0;
+  border-radius: 8px;
+  background: #3a2168;
+  color: #fff;
+  font-weight: 700;
+  font-size: 17px;
+  transition: all 0.15s;
+  padding: 0;
+}
+:where(.pg-judge) .sc3 button:hover {
+  background: #6b3ad6;
+}
+:where(.pg-judge) .sc3 button.on {
+  background: #1fe8b0;
+  color: #0e0518;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-judge) .jd {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-judge) .jd .li .ls {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 10px;
+  }
+  :where(.pg-judge) .jr {
+    flex: 0 0 290px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-judge) .sc3 {
+    gap: 4px;
+  }
+  :where(.pg-judge) .sc3 button {
+    height: 44px;
+    font-size: 16px;
+    border-radius: 6px;
+  }
+}
+/* Small laptops and landscape tablets: the desktop columns need tighter tracks here. */
+@container pr (min-width:1001px) and (max-width:1240px) {
+  :where(.pg-judge) .jd {
+    grid-template-columns: 250px minmax(0, 1fr) 350px;
+  }
+  :where(.pg-judge) .jr {
+    grid-template-columns: 60px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+  :where(.pg-judge) .jr img {
+    width: 60px;
+    height: 46px;
+  }
+}
+@container pr (max-width:360px) {
+  /* Two rows of five, so each mark is easy to hit. */
+  :where(.pg-judge) .sc3 {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}

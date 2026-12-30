@@ -1,0 +1,50 @@
+:where(.pg-ds-states) .sx {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+:where(.pg-ds-states) .sx > section {
+  border-radius: 32px;
+  padding: 40px 44px;
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+:where(.pg-ds-states) .sx .two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 20px;
+  align-items: center;
+  margin: auto 0;
+}
+@keyframes ds-ld {
+  0% {
+    width: 4%;
+  }
+  60% {
+    width: 72%;
+  }
+  100% {
+    width: 96%;
+  }
+}
+@container pr (max-width:1000px) {
+  :where(.pg-ds-states) .sx {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-ds-states) .sx .two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-ds-states) .sx > section {
+    padding: 26px;
+  }
+}
+/* Small laptops and landscape tablets: the desktop columns need tighter tracks here. */
+@container pr (min-width:1001px) and (max-width:1240px) {
+  :where(.pg-ds-states) .sx .two {
+    grid-template-columns: minmax(0, 1fr) 150px;
+  }
+}

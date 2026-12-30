@@ -1,0 +1,112 @@
+:where(.pg-prizes) .st {
+  position: relative;
+  height: calc(min(100cqw, 1500px) * 0.5);
+  display: flex;
+  align-items: flex-start;
+  padding-top: 30px;
+  justify-content: center;
+}
+:where(.pg-prizes) .st .n {
+  font-size: min(17.4cqw, 262px);
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  color: #ffc53a;
+}
+:where(.pg-prizes) .st .cup {
+  position: absolute;
+  left: 50%;
+  bottom: -5%;
+  width: min(32.5cqw, 480px);
+  transform: translateX(-50%);
+}
+:where(.pg-prizes) .st .cn {
+  position: absolute;
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:where(.pg-prizes) .bx {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: #241040;
+  color: #fff;
+  border-radius: 32px;
+  padding: 30px 26px 34px;
+  text-align: center;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+:where(.pg-prizes) .bx:hover {
+  background: #32165c;
+  transform: translateY(-8px);
+}
+:where(.pg-prizes) .bx img {
+  height: 190px;
+  width: auto;
+  margin: 0 auto 20px;
+}
+@keyframes pz-shake {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  20% {
+    transform: rotate(-9deg);
+  }
+  40% {
+    transform: rotate(9deg);
+  }
+  60% {
+    transform: rotate(-6deg);
+  }
+  80% {
+    transform: rotate(5deg);
+  }
+}
+:where(.pg-prizes) .pc {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+@keyframes pz-fly {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-260px) scale(0.5);
+    opacity: 0;
+  }
+}
+:where(.pg-prizes) .how {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+:where(.pg-prizes) .how > div {
+  padding: 90px 60px;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-prizes) .pc,
+  :where(.pg-prizes) .how {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-prizes) .pc {
+    gap: 30px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-prizes) .st {
+    height: 88cqw;
+    padding-top: 8cqw;
+  }
+  :where(.pg-prizes) .st .cup {
+    width: 62cqw;
+    bottom: -3cqw;
+  }
+  :where(.pg-prizes) .how > div {
+    padding: 56px 20px;
+  }
+}

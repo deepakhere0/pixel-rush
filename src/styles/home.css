@@ -1,0 +1,386 @@
+:where(.pg-home) .hs {
+  --u: min(1cqw, 17px);
+  position: relative;
+  width: calc(var(--u) * 100);
+  height: calc(var(--u) * 46.5);
+  margin: 0 auto;
+}
+:where(.pg-home) .hs > * {
+  position: absolute;
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:where(.pg-home) .hs .wp {
+  left: calc(var(--u) * 3.5);
+  top: calc(var(--u) * 15.2);
+  width: calc(var(--u) * 57);
+  transform: translate(calc(var(--mx, 0) * -10px), calc(var(--my, 0) * -6px));
+}
+:where(.pg-home) .hs .wr {
+  left: calc(var(--u) * 41.5);
+  top: calc(var(--u) * 29);
+  width: calc(var(--u) * 54.6);
+  transform: translate(calc(var(--mx, 0) * -16px), calc(var(--my, 0) * -8px));
+}
+:where(.pg-home) .hs .r1 {
+  left: calc(var(--u) * 2.4);
+  top: calc(var(--u) * 1.8);
+  width: calc(var(--u) * 15);
+}
+:where(.pg-home) .hs .r2 {
+  left: calc(var(--u) * 16.6);
+  top: calc(var(--u) * 1.8);
+  width: calc(var(--u) * 15);
+}
+:where(.pg-home) .hs .r3 {
+  left: calc(var(--u) * 34.6);
+  top: calc(var(--u) * 1.8);
+  width: calc(var(--u) * 15);
+}
+:where(.pg-home) .hs .r4 {
+  left: calc(var(--u) * 51.6);
+  top: calc(var(--u) * 10);
+  width: calc(var(--u) * 15);
+}
+:where(.pg-home) .hs .r1,
+:where(.pg-home) .hs .r2,
+:where(.pg-home) .hs .r3,
+:where(.pg-home) .hs .r4 {
+  transform: translate(calc(var(--mx, 0) * -10px), calc(var(--my, 0) * -6px));
+}
+:where(.pg-home) .hs .r5 {
+  left: calc(var(--u) * 65.5);
+  top: calc(var(--u) * 0.2);
+  width: calc(var(--u) * 31);
+  transform: translate(calc(var(--mx, 0) * -26px), calc(var(--my, 0) * -12px));
+}
+:where(.pg-home) .hs .tx {
+  left: calc(var(--u) * 4.2);
+  top: calc(var(--u) * 30.4);
+  width: calc(var(--u) * 35);
+}
+:where(.pg-home) .hs h1 {
+  font-size: max(26px, calc(var(--u) * 2.3));
+  line-height: 1.04;
+}
+:where(.pg-home) .strip {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1.35fr;
+  gap: 40px;
+  align-items: end;
+}
+:where(.pg-home) .say {
+  font-size: clamp(34px, 5.3cqw, 78px);
+  line-height: 1.12;
+}
+:where(.pg-home) .say img {
+  display: inline-block;
+  height: 1.05em;
+  vertical-align: -0.22em;
+  margin: 0 0.06em;
+}
+:where(.pg-home) .sq {
+  display: flex;
+  gap: 12px;
+  height: 600px;
+}
+:where(.pg-home) .sq button {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  color: #fff;
+  text-align: left;
+  border-radius: 32px;
+  transition: flex 0.55s cubic-bezier(0.2, 0.85, 0.25, 1.05);
+}
+:where(.pg-home) .sq button.on {
+  flex: 3.1 1 0;
+}
+:where(.pg-home) .sq .rbx {
+  position: absolute;
+  left: 50%;
+  bottom: -26px;
+  width: 330px;
+  margin-left: -165px;
+  transition: all 0.55s cubic-bezier(0.2, 0.85, 0.25, 1.05);
+}
+:where(.pg-home) .sq .on .rbx {
+  left: auto;
+  right: -18px;
+  bottom: -30px;
+  width: 470px;
+  margin-left: 0;
+}
+:where(.pg-home) .sq .big {
+  position: absolute;
+  left: 18px;
+  top: 26px;
+  right: 12px;
+}
+:where(.pg-home) .sq .on .big {
+  left: 30px;
+}
+:where(.pg-home) .sq .nm {
+  font-size: 23px;
+}
+:where(.pg-home) .sq .on .nm {
+  font-size: 44px;
+}
+:where(.pg-home) .sq .bio {
+  max-width: 290px;
+  margin-top: 14px;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 550;
+}
+:where(.pg-home) .prz {
+  position: relative;
+  min-height: 860px;
+}
+:where(.pg-home) .num {
+  font-size: clamp(64px, 16.6cqw, 250px);
+  line-height: 0.8;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+:where(.pg-home) .pz {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1fr);
+}
+:where(.pg-home) .pcup {
+  margin-top: -70px;
+}
+:where(.pg-home) .play {
+  display: grid;
+  grid-template-columns: 1.75fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+:where(.pg-home) .pk {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 92px;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius: 18px;
+  background: #241040;
+  color: #fff;
+  text-align: left;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+:where(.pg-home) .pk:hover {
+  background: #32165c;
+  transform: translateX(6px);
+}
+:where(.pg-home) .pk.on {
+  border-color: #35d6ff;
+  background: #32165c;
+}
+:where(.pg-home) .pk img {
+  width: 104px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: none;
+}
+:where(.pg-home) .end {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin: 30px -40px -60px;
+}
+:where(.pg-home) .end > div {
+  width: 23%;
+  margin: 0 -1%;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-home) .hs {
+    height: calc(var(--u) * 50);
+  }
+  :where(.pg-home) .hs .tx {
+    width: calc(var(--u) * 38);
+    left: 36px;
+  }
+  :where(.pg-home) .hs h1 {
+    font-size: 21px;
+  }
+  :where(.pg-home) .hs .tx .row {
+    gap: 8px;
+    margin-top: 16px !important;
+  }
+  :where(.pg-home) .hs .tx .btn {
+    min-height: 50px;
+    padding: 2px 14px 9px;
+    font-size: 16px;
+  }
+  :where(.pg-home) .strip {
+    grid-template-columns: 1fr 1fr;
+  }
+  :where(.pg-home) .strip > :last-child {
+    grid-column: 1/-1;
+  }
+  :where(.pg-home) .play {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  :where(.pg-home) .sq {
+    height: 560px;
+  }
+  :where(.pg-home) .sq .rbx {
+    width: 250px;
+    margin-left: -125px;
+  }
+  :where(.pg-home) .sq .on .rbx {
+    width: 380px;
+    margin-left: 0;
+  }
+  :where(.pg-home) .sq .nm {
+    font-size: 15px;
+  }
+  :where(.pg-home) .sq .big {
+    left: 12px;
+    right: 4px;
+  }
+  :where(.pg-home) .sq .on .big {
+    left: 30px;
+  }
+  :where(.pg-home) .sq .on .nm {
+    font-size: 40px;
+  }
+  :where(.pg-home) .sq .bio {
+    max-width: 210px;
+    font-size: 18px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-home) .pz {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-home) .pcup {
+    margin: 16px auto 60px;
+    max-width: 300px !important;
+  }
+  :where(.pg-home) .hs {
+    --u: 1cqw;
+    height: auto;
+    padding-top: calc(var(--u) * 110);
+  }
+  :where(.pg-home) .hs .wp {
+    left: 4cqw;
+    top: 27cqw;
+    width: 88cqw;
+  }
+  :where(.pg-home) .hs .wr {
+    left: 9cqw;
+    top: 48cqw;
+    width: 87cqw;
+  }
+  :where(.pg-home) .hs .r1 {
+    left: 1cqw;
+    top: 4cqw;
+    width: 26cqw;
+  }
+  :where(.pg-home) .hs .r2 {
+    left: 24cqw;
+    top: 4cqw;
+    width: 26cqw;
+  }
+  :where(.pg-home) .hs .r3 {
+    left: 48cqw;
+    top: 4cqw;
+    width: 26cqw;
+  }
+  :where(.pg-home) .hs .r4 {
+    left: 75cqw;
+    top: 16.6cqw;
+    width: 26cqw;
+  }
+  :where(.pg-home) .hs .r5 {
+    left: 26cqw;
+    top: 62cqw;
+    width: 48cqw;
+  }
+  :where(.pg-home) .hs .tx {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: auto;
+    padding: 0 20px;
+  }
+  :where(.pg-home) .hs .tx .row {
+    gap: 12px;
+    margin-top: 22px !important;
+  }
+  :where(.pg-home) .hs .tx .btn {
+    flex: 1 1 100%;
+    min-height: 60px;
+    padding: 4px 24px 12px;
+    font-size: 19px;
+  }
+  :where(.pg-home) .hs h1 {
+    font-size: 27px;
+  }
+  :where(.pg-home) .strip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  :where(.pg-home) .strip > :last-child {
+    grid-column: auto;
+  }
+  :where(.pg-home) .sq {
+    flex-direction: column;
+    height: auto;
+  }
+  :where(.pg-home) .sq button {
+    flex: none;
+    height: 104px;
+    border-radius: 24px;
+    transition: height 0.5s;
+  }
+  :where(.pg-home) .sq button.on {
+    flex: none;
+    height: 420px;
+  }
+  :where(.pg-home) .sq .rbx {
+    left: auto;
+    right: 8px;
+    bottom: -66px;
+    width: 170px;
+    margin: 0;
+  }
+  :where(.pg-home) .sq .on .rbx {
+    width: 290px;
+    right: 14px;
+    bottom: -22px;
+  }
+  :where(.pg-home) .sq .nm {
+    font-size: 23px;
+  }
+  :where(.pg-home) .sq .big,
+  :where(.pg-home) .sq .on .big {
+    left: 20px;
+    top: 20px;
+  }
+  :where(.pg-home) .sq .bio {
+    max-width: 300px;
+  }
+  :where(.pg-home) .prz {
+    min-height: 0;
+  }
+  :where(.pg-home) .pk img {
+    width: 88px;
+    height: 64px;
+  }
+  :where(.pg-home) .end {
+    margin: 24px -60px -34px;
+  }
+  :where(.pg-home) .end > div {
+    width: 32%;
+    margin: 0 -4%;
+  }
+}

@@ -1,0 +1,25 @@
+.ft a {
+  color: #d6c9f0;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 17px;
+  font-weight: 550;
+}
+.ft a:hover {
+  color: #35d6ff;
+}
+.ft .cols {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+@container pr (max-width:1000px) {
+  .ft .cols {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ft .cols > :first-child {
+    grid-column: 1/-1;
+  }
+}

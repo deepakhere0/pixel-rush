@@ -1,0 +1,132 @@
+:where(.pg-rules) .rk {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 50px;
+  align-items: center;
+}
+:where(.pg-rules) .q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 2px solid #d9ccf5;
+  font-size: 20px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+:where(.pg-rules) .yn {
+  display: flex;
+  flex: none;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #1a0630;
+}
+:where(.pg-rules) .yn button {
+  min-width: 64px;
+  min-height: 44px;
+  border: 0;
+  background: #fff;
+  color: #1a0630;
+  font-weight: 700;
+}
+:where(.pg-rules) .yn button.on {
+  background: #1a0630;
+  color: #fff;
+}
+:where(.pg-rules) .bk {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  background: #f3edff;
+  color: #1a0630;
+}
+:where(.pg-rules) .bk nav {
+  background: #e2d6fb;
+  padding: 46px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+:where(.pg-rules) .bk nav a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 12px;
+  color: #1a0630;
+  text-decoration: none;
+  font-weight: 650;
+}
+:where(.pg-rules) .bk nav a:hover {
+  background: #1a0630;
+  color: #fff;
+}
+:where(.pg-rules) .rl {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 36px;
+  padding: 46px 0;
+  border-bottom: 3px dashed #c9b8ee;
+}
+:where(.pg-rules) .rl:last-child {
+  border-bottom: 0;
+}
+:where(.pg-rules) .rl p,
+:where(.pg-rules) .rl li {
+  font-size: 20px;
+  line-height: 1.5;
+}
+:where(.pg-rules) .sub {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+:where(.pg-rules) .sub div {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+}
+:where(.pg-rules) .sub img {
+  height: 88px;
+  margin-bottom: 14px;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-rules) .rk,
+  :where(.pg-rules) .bk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-rules) .bk nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 18px;
+  }
+  :where(.pg-rules) .rl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-rules) .chk {
+    padding: 26px 22px !important;
+  }
+  :where(.pg-rules) .yn button {
+    min-width: 52px;
+  }
+  :where(.pg-rules) .sub {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-rules) .q {
+    font-size: 18px;
+  }
+  :where(.pg-rules) .bk nav a {
+    padding: 0 12px;
+    font-size: 16px;
+  }
+}
+/* Small laptops and landscape tablets: the desktop columns need tighter tracks here. */
+@container pr (min-width:1001px) and (max-width:1240px) {
+  :where(.pg-rules) .rl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+}

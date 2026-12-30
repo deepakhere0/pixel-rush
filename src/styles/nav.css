@@ -1,0 +1,67 @@
+.nv a {
+  color: #fff;
+  text-decoration: none;
+}
+.nv .nl {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 13px;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+.nv .nl:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+.nv .nl b {
+  position: absolute;
+  left: 13px;
+  bottom: 4px;
+  height: 4px;
+  width: 0;
+  background: var(--cyan);
+  transition: width 0.25s;
+}
+.nv .nl:hover b {
+  width: calc(100% - 26px);
+}
+.nv .nl[aria-current="page"] b {
+  width: calc(100% - 26px);
+  background: var(--magenta);
+}
+.nv .mm {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+  padding: 0 4px;
+  font-family: var(--display);
+  font-stretch: 125%;
+  font-weight: 800;
+  font-size: 23px;
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid #4a2a80;
+}
+.nv .mm:hover {
+  color: var(--cyan);
+}
+/* Between the phone menu and a full desktop, tighter links keep every label on one line. */
+.nv .nl {
+  white-space: nowrap;
+}
+@container (max-width: 1280px) {
+  .nv .nl {
+    padding: 0 7px;
+    font-size: 15px;
+  }
+  .nv .nl b {
+    left: 7px;
+  }
+  .nv .nl:hover b,
+  .nv .nl[aria-current="page"] b {
+    width: calc(100% - 14px);
+  }
+}

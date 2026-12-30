@@ -1,0 +1,53 @@
+:where(.pg-ds-foundations) .sw {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0;
+  border-radius: 28px;
+  overflow: hidden;
+}
+:where(.pg-ds-foundations) .sw > div {
+  min-height: 190px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+:where(.pg-ds-foundations) .sw b {
+  font-size: 20px;
+  line-height: 1.2;
+}
+:where(.pg-ds-foundations) .sw span {
+  font-size: 16px;
+  line-height: 1.35;
+}
+:where(.pg-ds-foundations) .ty {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 30px;
+  align-items: baseline;
+  padding: 22px 0;
+  border-bottom: 1px solid #3a2168;
+}
+:where(.pg-ds-foundations) .rad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+:where(.pg-ds-foundations) .rad > div {
+  width: 190px;
+}
+:where(.pg-ds-foundations) .rad i {
+  display: block;
+  height: 120px;
+  background: #5a2bd8;
+  margin-bottom: 12px;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-ds-foundations) .sw {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  :where(.pg-ds-foundations) .ty {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}

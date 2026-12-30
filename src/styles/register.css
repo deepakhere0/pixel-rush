@@ -1,0 +1,205 @@
+:where(.pg-register) .rg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  min-height: 1020px;
+}
+:where(.pg-register) .rg .lf {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.6s;
+}
+:where(.pg-register) .rg .rt {
+  background: #190a2c;
+  padding: 40px 70px 60px;
+  display: flex;
+  flex-direction: column;
+}
+:where(.pg-register) .bub {
+  position: relative;
+  background: #fff;
+  color: #1a0630;
+  border-radius: 24px;
+  padding: 20px 26px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  max-width: 420px;
+  animation: pr-pop 0.3s var(--ease);
+}
+:where(.pg-register) .bub::after {
+  content: "";
+  position: absolute;
+  left: 48px;
+  bottom: -16px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  box-shadow:
+    16px 0 0 #fff,
+    0 16px 0 -0px transparent;
+}
+:where(.pg-register) .pg {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+:where(.pg-register) .pg div {
+  font-size: 16px;
+  font-weight: 600;
+  color: #b3a1d8;
+}
+:where(.pg-register) .pg i {
+  display: block;
+  height: 14px;
+  background: #3a2168;
+  margin-bottom: 10px;
+  overflow: hidden;
+  position: relative;
+}
+:where(.pg-register) .pg i b {
+  position: absolute;
+  inset: 0;
+  width: 0;
+  background: #1fe8b0;
+  transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:where(.pg-register) .pg .on {
+  color: #fff;
+}
+:where(.pg-register) .pg .on i b {
+  width: 50%;
+  background: #ff35c4;
+}
+:where(.pg-register) .pg .ok {
+  color: #fff;
+}
+:where(.pg-register) .pg .ok i b {
+  width: 100%;
+}
+:where(.pg-register) .av {
+  width: 96px;
+  height: 96px;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  background: #241040;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+:where(.pg-register) .av:hover {
+  background: #32165c;
+  transform: translateY(-4px);
+}
+:where(.pg-register) .av.on {
+  border-color: #35d6ff;
+  background: #32165c;
+}
+:where(.pg-register) .av img {
+  height: 78px;
+}
+:where(.pg-register) .mb {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid #3a2168;
+}
+:where(.pg-register) .cb {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  font-size: 18px;
+  line-height: 1.4;
+  padding: 10px 0;
+  cursor: pointer;
+}
+:where(.pg-register) .cb input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border: 3px solid #8f72d6;
+  border-radius: 8px;
+  background: #0e0518;
+  cursor: pointer;
+}
+:where(.pg-register) .cb input:checked {
+  background: #1fe8b0;
+  border-color: #1fe8b0;
+  box-shadow: inset 0 0 0 6px #0e0518;
+}
+:where(.pg-register) .sm-r {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 10px 20px;
+  font-size: 18px;
+}
+:where(.pg-register) .sm-r dt {
+  color: #b3a1d8;
+}
+:where(.pg-register) .sm-r dd {
+  font-weight: 600;
+}
+@keyframes rg-tk {
+  from {
+    transform: translateY(-60px) rotate(-8deg);
+  }
+  to {
+    transform: rotate(-2deg);
+  }
+}
+@container pr (max-width:1000px) {
+  :where(.pg-register) .rg {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-register) .rg .lf {
+    min-height: 0;
+  }
+  :where(.pg-register) .rg .rt {
+    padding: 36px;
+  }
+  :where(.pg-register) .rg .rb3 {
+    width: 260px !important;
+    margin: 0 auto -60px !important;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-register) .rg .rt {
+    padding: 26px 20px 40px;
+  }
+  :where(.pg-register) .mb {
+    grid-template-columns: 1fr;
+  }
+  :where(.pg-register) .pg div {
+    font-size: 14px;
+  }
+  :where(.pg-register) .sm-r {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  :where(.pg-register) .sm-r dd {
+    margin-bottom: 12px;
+  }
+  :where(.pg-register) .av {
+    width: 60px;
+    height: 64px;
+    border-radius: 14px;
+  }
+  :where(.pg-register) .av img {
+    height: 50px;
+  }
+  :where(.pg-register) .rg .rb3 {
+    width: 190px !important;
+    margin: 0 0 -40px auto !important;
+  }
+  :where(.pg-register) .bub {
+    font-size: 18px;
+  }
+}

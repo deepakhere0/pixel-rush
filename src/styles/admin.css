@@ -1,0 +1,156 @@
+:where(.pg-admin) .ad {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+}
+:where(.pg-admin) .ad > nav {
+  background: #0e0518;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+:where(.pg-admin) .ad > nav a.n {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 12px;
+  color: #d6c9f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+:where(.pg-admin) .ad > nav a.n:hover {
+  background: #241040;
+  color: #fff;
+}
+:where(.pg-admin) .ad > nav a.n[aria-current] {
+  background: #ff35c4;
+  color: #1a0630;
+}
+:where(.pg-admin) .stg {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+:where(.pg-admin) .stg button {
+  min-height: 74px;
+  border: 0;
+  background: #32165c;
+  color: #d6c9f0;
+  font-weight: 650;
+  font-size: 16px;
+  line-height: 1.2;
+  padding: 8px;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 50%,
+    calc(100% - 14px) 100%,
+    0 100%,
+    14px 50%
+  );
+  transition: background 0.2s;
+}
+:where(.pg-admin) .stg button:first-child {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 50%,
+    calc(100% - 14px) 100%,
+    0 100%
+  );
+}
+:where(.pg-admin) .stg button:hover {
+  background: #4a2a80;
+}
+:where(.pg-admin) .stg .dn {
+  background: #4a1fc0;
+  color: #fff;
+}
+:where(.pg-admin) .stg .on {
+  background: #ff35c4;
+  color: #1a0630;
+}
+:where(.pg-admin) .kp {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-top: 2px solid #3a2168;
+  border-bottom: 2px solid #3a2168;
+}
+:where(.pg-admin) .kp > div {
+  padding: 20px 24px;
+  border-right: 1px solid #3a2168;
+}
+:where(.pg-admin) .kp > div:first-child {
+  padding-left: 0;
+}
+:where(.pg-admin) .kp > div:last-child {
+  border-right: 0;
+}
+:where(.pg-admin) .ac {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 24px;
+}
+:where(.pg-admin) .col {
+  flex: 1;
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  border: 0;
+  background: none;
+  padding: 0 1px;
+}
+:where(.pg-admin) .col span {
+  display: block;
+  width: 100%;
+  background: #9a6bff;
+  border-radius: 4px 4px 0 0;
+  transition: background 0.15s;
+}
+:where(.pg-admin) .col:hover span,
+:where(.pg-admin) .col:focus-visible span {
+  background: #35d6ff;
+}
+:where(.pg-admin) .stt {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+  font-size: 16px;
+}
+@container pr (max-width:1000px) {
+  :where(.pg-admin) .ad {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-admin) .ad > nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  :where(.pg-admin) .ac {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-admin) .kp {
+    grid-template-columns: 1fr 1fr;
+  }
+  :where(.pg-admin) .stg {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  :where(.pg-admin) .stg button,
+  :where(.pg-admin) .stg button:first-child {
+    clip-path: none;
+    border-radius: 10px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-admin) .kp > div,
+  :where(.pg-admin) .kp > div:first-child {
+    padding: 16px 10px;
+  }
+  :where(.pg-admin) .stg {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

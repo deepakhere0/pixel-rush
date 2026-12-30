@@ -1,0 +1,61 @@
+:where(.pg-ds-components) .b {
+  padding: 44px 0;
+  border-bottom: 2px solid #3a2168;
+}
+:where(.pg-ds-components) .b:last-child {
+  border: 0;
+}
+:where(.pg-ds-components) .b > h2 {
+  margin-bottom: 24px;
+}
+:where(.pg-ds-components) .cap {
+  font-size: 15px;
+  color: #b3a1d8;
+  margin-top: 10px;
+  text-align: center;
+}
+:where(.pg-ds-components) .tg {
+  position: relative;
+  width: 76px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: #4a2a80;
+  padding: 0;
+  transition: background 0.2s;
+}
+:where(.pg-ds-components) .tg i {
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.25, 1.2);
+}
+:where(.pg-ds-components) .tg.on {
+  background: #1fe8b0;
+}
+:where(.pg-ds-components) .tg.on i {
+  transform: translateX(32px);
+}
+:where(.pg-ds-components) .sg {
+  display: inline-flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 18px;
+  background: #0e0518;
+}
+:where(.pg-ds-components) .sg button {
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 13px;
+  background: transparent;
+  font-weight: 700;
+}
+:where(.pg-ds-components) .sg .on {
+  background: #ff35c4;
+  color: #1a0630;
+}

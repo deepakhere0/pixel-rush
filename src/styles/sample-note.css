@@ -1,0 +1,18 @@
+.sample-banner {
+  box-sizing: border-box;
+  padding: 9px 16px;
+  background: var(--gold);
+  color: #1a0630;
+  font: 550 15px/1.35 var(--body);
+  text-align: center;
+}
+.pr .practice-note {
+  border-left: 5px solid var(--gold);
+  padding: 4px 0 4px 16px;
+  color: var(--soft);
+  font-size: 17px;
+  line-height: 1.4;
+}
+.pr .practice-note b {
+  color: var(--gold);
+}

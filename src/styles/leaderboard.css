@@ -1,0 +1,114 @@
+:where(.pg-board) .pod {
+  position: relative;
+  height: 880px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  gap: 0;
+  max-width: 1080px;
+  margin: 0 auto;
+  align-items: end;
+  overflow: hidden;
+  padding: 0 10px;
+}
+:where(.pg-board) .pod .c {
+  position: relative;
+}
+:where(.pg-board) .pod .b {
+  width: 100%;
+  display: block;
+}
+:where(.pg-board) .pod .r {
+  position: absolute;
+  left: 50%;
+  width: 76%;
+  transform: translateX(-50%);
+  bottom: calc(100% - 12%);
+}
+:where(.pg-board) .pod .tg {
+  text-align: center;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+}
+@keyframes lb-rise {
+  from {
+    transform: translateY(420px);
+  }
+  to {
+    transform: none;
+  }
+}
+:where(.pg-board) .seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 18px;
+  background: #0e0518;
+}
+:where(.pg-board) .seg button {
+  min-height: 50px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 13px;
+  background: transparent;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  transition: background 0.2s;
+}
+:where(.pg-board) .seg button:hover {
+  background: #32165c;
+}
+:where(.pg-board) .seg button.on {
+  background: #ff35c4;
+  color: #1a0630;
+}
+:where(.pg-board) .brw {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 50px;
+  align-items: start;
+}
+:where(.pg-board) .bar {
+  height: 16px;
+  border-radius: 0 8px 8px 0;
+  background: #8148ff;
+  transition: width 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes lb-conf {
+  from {
+    transform: translateY(-80px) rotate(0);
+  }
+  to {
+    transform: translateY(820px) rotate(540deg);
+  }
+}
+@container pr (max-width:1000px) {
+  :where(.pg-board) .brw {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :where(.pg-board) .pod {
+    height: 640px;
+  }
+}
+@container pr (max-width:620px) {
+  :where(.pg-board) .pod {
+    height: 470px;
+    padding: 0;
+  }
+  :where(.pg-board) .pod .r {
+    width: 98%;
+  }
+  :where(.pg-board) .seg button {
+    padding: 0 14px;
+    font-size: 16px;
+  }
+  :where(.pg-board) .brw {
+    gap: 110px;
+  }
+  :where(.pg-board) .lbx {
+    display: none;
+  }
+}
